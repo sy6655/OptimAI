@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "sharpness_metric": "normalized_sharpness",
+  "sharpness_atol": 0.0005,
+  "sharpness_rtol": 0.1,
+  "train_loss_atol": 0.02,
+  "train_loss_rtol": 0.0,
+  "same_seed": true,
+  "same_initialization": true,
+  "selection": "greedy-distance-without-replacement-per-method-pair",
+  "require_completed_training": true
+}

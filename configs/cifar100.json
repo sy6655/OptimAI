@@ -1,0 +1,23 @@
+{
+  "dataset": "cifar100",
+  "model": "resnet18",
+  "output_dir": "runs/cifar100",
+  "epochs": 200,
+  "batch_size": 128,
+  "lr": 0.1,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "rho": 0.05,
+  "sam_fraction": 0.5,
+  "measure_every": 25,
+  "measurement": {
+    "subset_size": 1024,
+    "subset_seed": 1729,
+    "batch_size": 256,
+    "rho": 0.05,
+    "normalized_rho": 0.05,
+    "steps": 10,
+    "restarts": 3,
+    "hessian_steps": 20
+  }
+}

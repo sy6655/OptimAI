@@ -1,0 +1,23 @@
+{
+  "dataset": "fake",
+  "model": "tiny",
+  "output_dir": "runs/smoke",
+  "epochs": 2,
+  "batch_size": 8,
+  "eval_batch_size": 8,
+  "workers": 0,
+  "device": "cpu",
+  "cpu_threads": 2,
+  "fake_train_size": 16,
+  "fake_test_size": 8,
+  "train_eval_size": 16,
+  "measure_every": 1,
+  "swa_start": 0.5,
+  "measurement": {
+    "subset_size": 8,
+    "batch_size": 4,
+    "steps": 2,
+    "restarts": 2,
+    "hessian_steps": 3
+  }
+}

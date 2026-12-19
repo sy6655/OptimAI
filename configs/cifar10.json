@@ -1,0 +1,32 @@
+{
+  "dataset": "cifar10",
+  "model": "resnet18",
+  "data_dir": "data",
+  "output_dir": "runs/cifar10",
+  "epochs": 200,
+  "batch_size": 128,
+  "eval_batch_size": 256,
+  "workers": 4,
+  "device": "auto",
+  "lr": 0.1,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "rho": 0.05,
+  "sam_fraction": 0.5,
+  "swa_start": 0.75,
+  "train_eval_size": 5000,
+  "measure_every": 25,
+  "measure_final": true,
+  "measurement": {
+    "subset_size": 1024,
+    "subset_seed": 1729,
+    "batch_size": 256,
+    "rho": 0.05,
+    "normalized_rho": 0.05,
+    "scale_floor": 0.001,
+    "steps": 10,
+    "restarts": 3,
+    "hessian_steps": 20,
+    "probe_seed": 2718
+  }
+}
